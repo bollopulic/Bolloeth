@@ -80,6 +80,13 @@
     col.value-col {
       width: 59%;
     }
+
+    .timestamp {
+      margin-top: 12px;
+      font-size: 10px;
+      color: #333333;
+      text-align: left;
+    }
   </style>
 </head>
 <body>
@@ -91,5 +98,63 @@
 
     <table>
       <colgroup>
+        <col class="field-col" />
+        <col class="value-col" />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Field</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Serial Number</td>
+          <td>AIS-22-22-020000012775</td>
+        </tr>
+        <tr>
+          <td>Plate Number</td>
+          <td>OR-01-18216</td>
+        </tr>
+        <tr>
+          <td>Chassis Number</td>
+          <td>MD2A25BZXDWB62385</td>
+        </tr>
+        <tr>
+          <td>Bolo Plate</td>
+          <td>OR</td>
+        </tr>
+        <tr>
+          <td>Bolo Year</td>
+          <td>2019</td>
+        </tr>
+        <tr>
+          <td>Service Place</td>
+          <td>Adama</td>
+        </tr>
+        <tr>
+          <td>Bolo Number</td>
+          <td>0081723</td>
+        </tr>
+      </tbody>
+    </table>
 
-        
+    <div class="timestamp" id="generated-time">Generated on: 2026-12-01 10:49:00</div>
+  </main>
+
+  <script>
+    function formatTimestamp(date) {
+      const pad = (n) => String(n).padStart(2, '0');
+      const year = date.getFullYear();
+      const month = pad(date.getMonth() + 1);
+      const day = pad(date.getDate());
+      const hours = pad(date.getHours());
+      const minutes = pad(date.getMinutes());
+      const seconds = pad(date.getSeconds());
+      return `Generated on: ${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+    }
+
+    document.getElementById('generated-time').textContent = formatTimestamp(new Date());
+  </script>
+</body>
+</html>
