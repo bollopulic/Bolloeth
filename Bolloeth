@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIS CERTIFICATE</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      min-height: 100vh;
+    }
+
+    #certificate-view {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 14px 40px 14px;
+    }
+
+    .header-section {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .header-section h1 {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #000000;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .header-section h2 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #111111;
+      text-transform: uppercase;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid #d9d9d9;
+      font-size: 11px;
+    }
+
+    thead th {
+      background-color: #f2f2f2;
+      color: #111111;
+      font-weight: 700;
+      text-align: left;
+      padding: 7px 10px;
+      border-bottom: 1px solid #d9d9d9;
+    }
+
+    tbody td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #e6e6e6;
+      color: #222222;
+      vertical-align: middle;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 1px solid #d9d9d9;
+    }
+
+    col.field-col {
+      width: 41%;
+    }
+
+    col.value-col {
+      width: 59%;
+    }
+  </style>
+</head>
+<body>
+  <main id="certificate-view">
+    <div class="header-section">
+      <h1>AIS CERTIFICATE</h1>
+      <h2>ANNUAL INSPECTION CERTIFICATE</h2>
+    </div>
+
+    <table>
+      <colgroup>
+        <col class="field-col" />
+        <col class="value-col" />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Field</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Serial Number</td>
+          <td>AIS-22-22-020000012775</td>
+        </tr>
+        <tr>
+          <td>Plate Number</td>
+          <td>OR-01-18216</td>
+        </tr>
+        <tr>
+          <td>Chassis Number</td>
+          <td>MD2A25BZXDWB62385</td>
+        </tr>
+        <tr>
+          <td>Rn Number</td>
+          <td>22-VN01907</td>
+        </tr>
+        <tr>
+          <td>Bolo Number</td>
+          <td>0081723</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
